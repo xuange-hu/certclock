@@ -1,0 +1,9 @@
+{
+  "as_of": "2026-12-01",
+  "certs": [
+    {"name":"legacy-ca","key_algo":"P-256","ca":"Root-P-256","not_after":"2028-06-01"},
+    {"name":"long-rsa","key_algo":"RSA-2048","ca":"DigiCert","not_after":"2031-01-01"},
+    {"name":"soon","key_algo":"RSA-2048","ca":"DigiCert","not_after":"2026-12-20"},
+    {"name":"mystery","key_algo":"SECRET","ca":"Internal","not_after":"2027-01-01"}
+  ]
+}
