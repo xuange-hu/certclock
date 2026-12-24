@@ -6,20 +6,26 @@
 
 ```bash
 cd certclock
-python -m pip install -e .
+python -m pip install "certclock @ git+https://github.com/xuange-hu/certclock@v1"
 python -m certclock --certs config/certs.json
 python -m certclock --certs config/certs.json --format json
 python -m certclock --certs config/certs.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 certclock report
   scanned   : 4
-  findings  : 2
-  [critical  ] CC001 certs.json:1 cert outlives Chrome P-256 milestone
-             evidence: name=legacy-ca not_after=2028-06-01 ca=Root-P-256
+  findings  : 4
+  [critical] CC001 certs.json:1 cert outlives Chrome P-256 milestone
+             evidence: name=legacy-ca not_after=2028-06-01 ca=Root-P-256 milestone=2027-03-15
+  [high    ] CC002 certs.json:2 classical cert outlives 2030 target
+             evidence: name=long-rsa not_after=2031-01-01 target=2030-12-31
+  [high    ] CC004 certs.json:4 unknown key algorithm
+             evidence: name=mystery key_algo=SECRET
+  [medium  ] CC003 certs.json:3 certificate expires within 30 days
+             evidence: name=soon not_after=2026-12-20 remaining=19d
 ```
 
 ## 规则表
