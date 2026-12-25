@@ -1,5 +1,8 @@
 # certclock
 
+
+[![ci](https://github.com/xuange-hu/certclock/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/certclock/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/certclock/releases/tag/v1)
+
 **证书 2028 年才过期,但 Chrome 2027-03-15 就不再信任 P-256 CA。certclock 用迁移里程碑倒推证书有效期,把「活过政策红线」的资产挑出来。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
